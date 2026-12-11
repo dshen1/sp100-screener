@@ -1,0 +1,175 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #0b0e14;
+  color: #d1d4dc;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.app {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px 24px 48px;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+h1 {
+  font-size: 22px;
+  margin: 0;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.search {
+  background: #131722;
+  border: 1px solid #2b2f3a;
+  color: #d1d4dc;
+  border-radius: 6px;
+  padding: 8px 12px;
+  width: 260px;
+}
+
+.chips {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.chip {
+  background: #131722;
+  border: 1px solid #2b2f3a;
+  color: #d1d4dc;
+  border-radius: 999px;
+  padding: 6px 14px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.chip:hover {
+  border-color: #4c5164;
+}
+
+.chip.active {
+  background: #2962ff;
+  border-color: #2962ff;
+  color: #fff;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+th {
+  text-align: left;
+  padding: 8px 10px;
+  border-bottom: 1px solid #2b2f3a;
+  cursor: pointer;
+  user-select: none;
+  white-space: nowrap;
+  color: #8b90a0;
+}
+
+th.num,
+td.num {
+  text-align: right;
+}
+
+td {
+  padding: 7px 10px;
+  border-bottom: 1px solid #1a1e28;
+  white-space: nowrap;
+}
+
+tbody tr {
+  cursor: pointer;
+}
+
+tbody tr:hover {
+  background: #161b26;
+}
+
+tbody tr.selected {
+  background: #1d2740;
+}
+
+.symbol {
+  font-weight: 600;
+}
+
+.up {
+  color: #26a69a;
+}
+
+.down {
+  color: #ef5350;
+}
+
+.empty {
+  text-align: center;
+  color: #8b90a0;
+  padding: 24px;
+}
+
+.loading,
+.error {
+  padding: 24px;
+  text-align: center;
+}
+
+.error {
+  color: #ef5350;
+}
+
+.detail {
+  margin-top: 28px;
+}
+
+.detail-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.detail-header h2 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.muted {
+  color: #8b90a0;
+  font-weight: 400;
+  font-size: 14px;
+}
+
+.panel-title {
+  font-size: 13px;
+  color: #8b90a0;
+  margin: 14px 0 6px;
+}
+
+.chart {
+  width: 100%;
+  border: 1px solid #1a1e28;
+  border-radius: 8px;
+  overflow: hidden;
+}
